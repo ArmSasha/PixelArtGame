@@ -1,0 +1,205 @@
+main-app.js?v=1768866865220:94 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+page.js:50 [Telegram.WebView] > postEvent web_app_set_header_color {color_key: 'bg_color'}
+page.js:50 [Telegram.WebView] > postEvent web_app_set_bottom_bar_color {color: '#ffffff'}
+page.js:50 [Telegram.WebView] > postEvent web_app_request_theme 
+page.js:50 [Telegram.WebView] > postEvent web_app_request_viewport 
+app-index.js:33  Warning: Extra attributes from the server: bis_skin_checked
+    at div
+    at div
+    at div
+    at LevelSelector (webpack-internal:///(app-pages-browser)/./components/LevelSelector.tsx:12:11)
+    at Home (webpack-internal:///(app-pages-browser)/./app/page.tsx:26:80)
+    at StaticGenerationSearchParamsBailoutProvider (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/static-generation-searchparams-bailout-provider.js:16:11)
+    at InnerLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:242:11)
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:73:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:81:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:76:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:84:11)
+    at LoadingBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:335:11)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:161:11)
+    at InnerScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:152:9)
+    at ScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:227:11)
+    at RenderFromTemplateContext (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/render-from-template-context.js:16:44)
+    at OuterLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:354:11)
+    at body
+    at html
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:73:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:81:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:76:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:84:11)
+    at DevRootNotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/dev-root-not-found-boundary.js:33:11)
+    at ReactDevOverlay (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/internal/ReactDevOverlay.js:84:9)
+    at HotReload (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/hot-reloader-client.js:307:11)
+    at Router (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:181:11)
+    at ErrorBoundaryHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:114:9)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:161:11)
+    at AppRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:536:13)
+    at ServerRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:129:11)
+    at RSCComponent
+    at Root (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:145:11)
+window.console.error @ app-index.js:33
+console.error @ hydration-error-info.js:45
+printWarning @ react-dom.development.js:94
+error @ react-dom.development.js:68
+warnForExtraAttributes @ react-dom.development.js:32589
+diffHydratedProperties @ react-dom.development.js:34970
+hydrateInstance @ react-dom.development.js:35973
+prepareToHydrateHostInstance @ react-dom.development.js:7299
+completeWork @ react-dom.development.js:19712
+completeUnitOfWork @ react-dom.development.js:25843
+performUnitOfWork @ react-dom.development.js:25648
+workLoopConcurrent @ react-dom.development.js:25623
+renderRootConcurrent @ react-dom.development.js:25579
+performConcurrentWorkOnRoot @ react-dom.development.js:24432
+workLoop @ scheduler.development.js:256
+flushWork @ scheduler.development.js:225
+performWorkUntilDeadline @ scheduler.development.js:534
+page.tsx:21 [Telegram.WebView] > postEvent web_app_ready 
+page.tsx:22 [Telegram.WebView] > postEvent web_app_expand 
+page.tsx:30 📱 Telegram WebApp version: 6.0
+page.tsx:31 📱 Is expanded: true
+page.tsx:40  Not running in Telegram, using test user ID
+eval @ page.tsx:40
+commitHookEffectListMount @ react-dom.development.js:21035
+commitHookPassiveMountEffects @ react-dom.development.js:23088
+commitPassiveMountOnFiber @ react-dom.development.js:23193
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23190
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23304
+recursivelyTraversePassiveMountEffects @ react-dom.development.js:23171
+commitPassiveMountOnFiber @ react-dom.development.js:23201
+commitPassiveMountEffects @ react-dom.development.js:23159
+flushPassiveEffectsImpl @ react-dom.development.js:26372
+flushPassiveEffects @ react-dom.development.js:26313
+eval @ react-dom.development.js:26050
+workLoop @ scheduler.development.js:256
+flushWork @ scheduler.development.js:225
+performWorkUntilDeadline @ scheduler.development.js:534
+useWebSocket.ts:135  WebSocket connection to 'wss://tasks-brick-church-scenario.trycloudflare.com/ws/0' failed: WebSocket is closed before the connection is established.
+eval @ useWebSocket.ts:135
+safelyCallDestroy @ react-dom.development.js:20802
+commitHookEffectListUnmount @ react-dom.development.js:20984
+invokePassiveEffectUnmountInDEV @ react-dom.development.js:23967
+invokeEffectsInDev @ react-dom.development.js:26716
+legacyCommitDoubleInvokeEffectsInDEV @ react-dom.development.js:26693
+commitDoubleInvokeEffectsInDEV @ react-dom.development.js:26680
+flushPassiveEffectsImpl @ react-dom.development.js:26389
+flushPassiveEffects @ react-dom.development.js:26313
+eval @ react-dom.development.js:26050
+workLoop @ scheduler.development.js:256
+flushWork @ scheduler.development.js:225
+performWorkUntilDeadline @ scheduler.development.js:534
+page.tsx:21 [Telegram.WebView] > postEvent web_app_ready 
+page.tsx:22 [Telegram.WebView] > postEvent web_app_expand 
+page.tsx:30 📱 Telegram WebApp version: 6.0
+page.tsx:31 📱 Is expanded: true
+page.tsx:40  Not running in Telegram, using test user ID
+eval @ page.tsx:40
+commitHookEffectListMount @ react-dom.development.js:21035
+invokePassiveEffectMountInDEV @ react-dom.development.js:23914
+invokeEffectsInDev @ react-dom.development.js:26716
+legacyCommitDoubleInvokeEffectsInDEV @ react-dom.development.js:26699
+commitDoubleInvokeEffectsInDEV @ react-dom.development.js:26680
+flushPassiveEffectsImpl @ react-dom.development.js:26389
+flushPassiveEffects @ react-dom.development.js:26313
+eval @ react-dom.development.js:26050
+workLoop @ scheduler.development.js:256
+flushWork @ scheduler.development.js:225
+performWorkUntilDeadline @ scheduler.development.js:534
+useWebSocket.ts:108  ❌ WebSocket error: Event {isTrusted: true, type: 'error', target: WebSocket, currentTarget: WebSocket, eventPhase: 2, …}
+window.console.error @ app-index.js:33
+console.error @ hydration-error-info.js:45
+ws.onerror @ useWebSocket.ts:108
+useWebSocket.ts:113 ❌ WebSocket disconnected
+favicon.ico:1   GET http://localhost:3000/favicon.ico 404 (Not Found)
+useWebSocket.ts:43 ✅ WebSocket connected
+useWebSocket.ts:43 ✅ WebSocket connected
+useWebSocket.ts:143 📤 Sending message: {type: 'load_level', payload: {…}}
+useWebSocket.ts:51 📨 Received: {type: 'pixel_art_state', payload: {…}}
+page.tsx:52 🎨 Pixel clicked: 50 Selected color: 1
+page.tsx:55 🖌️ Sending paint_pixel: {pixel_id: 50, color_number: 1}
+useWebSocket.ts:143 📤 Sending message: {type: 'paint_pixel', payload: {…}}
+useWebSocket.ts:51 📨 Received: {type: 'pixel_update', payload: {…}}
+page.tsx:52 🎨 Pixel clicked: 51 Selected color: 2
+page.tsx:55 🖌️ Sending paint_pixel: {pixel_id: 51, color_number: 2}
+useWebSocket.ts:143 📤 Sending message: {type: 'paint_pixel', payload: {…}}
+useWebSocket.ts:51 📨 Received: {type: 'pixel_update', payload: {…}}
